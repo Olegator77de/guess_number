@@ -5,8 +5,8 @@ while True:
     guess = int(input('Введи число: '))
     if number > guess:
         print('Бери больше')
-    if number < guess:
+    elif number < guess:
         print('Бери меньше')
-    if number == guess:
+    elif number == guess:
         break
 print('Классный у тебя джунджурик бро')
